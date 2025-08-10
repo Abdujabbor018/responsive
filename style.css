@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito Sans", sans-serif;
+
+}
+
+body {
+    background-color: rgba(32, 44, 54, 1);
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    background-color: rgba(32, 44, 54, 1);
+}
+
+.wrapper {
+    background-color: rgba(32, 44, 54, 1);
+}
+
+.navbar {
+    width: 1440px;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(43, 56, 68, 1);
+
+
+}
+
+h3 {
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    padding-left: 70px;
+    color: white;
+}
+
+p {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    padding-right: 70px;
+    transition: 0.3s;
+    color: white;
+}
+
+.navbar:hover p {
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    transition: 0.3s;
+    font-weight: 900;
+}
+
+::placeholder {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    padding-left: 50px;
+    color: rgba(255, 255, 255, 1);
+}
+
+input {
+    width: 480px;
+    height: 56px;
+    border-width: 1px;
+    background-color: rgba(43, 56, 68, 1);
+    border: 1px solid rgba(0, 0, 0, 1);
+    margin-left: 70px;
+    margin-top: 35px;
+}
+
+.flags1 {
+    display: flex;
+    justify-content: space-around;
+    width: 1400px;
+    height: 336px;
+    opacity: 1;
+    padding-left: 70px;
+    gap: 80px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+
+}
+
+.flag {
+    width: 264px;
+    height: 250px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 5px;
+    background-color: rgba(43, 56, 68, 1);
+    transition: 0.3s;
+}
+
+.flag img {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100%;
+
+}
+
+.flag h4 {
+    color: white;
+    font-family: Nunito Sans;
+    font-weight: 800;
+    font-size: 15px;
+
+    line-height: 26px;
+    letter-spacing: 0px;
+    text-align: center;
+    padding-top: 30px;
+    transition: 0.3s;
+}
+
+.flag:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
+
+.flag:hover h4 {
+    color: black;
+}
+
+.usa {
+    height: 150px;
+}
+
+@media screen and (max-width:1920px) and (min-width:1220) {
+ 
+}
+
+@media screen and (max-width:1220px) and (min-width:830px) {
+   .navbar{
+    width: 834px;
+   }
+   .flags1{
+    width: 834px;
+    flex-direction: row;
+   }
+   input{
+    width: 768px;
+
+   }
+}
+
+@media screen and (max-width:830px) and (min-width:0px) {
+.navbar{
+    width: 444px;
+   }
+    .flags1{
+    width: 344px;
+    flex-direction: row;
+   }
+   input{
+    width: 344px;
+   }
+}
